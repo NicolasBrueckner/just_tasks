@@ -1,0 +1,32 @@
+JustTasksApp specifications:
+	
+	main goal:
+		- create an app that makes it easy to create, see and complete 
+		  tasks.
+				
+	main screen:
+		- one main screen displaying tasks created today or marked as continuous
+		  and todays completed tasks at the bottom
+		- a history screen showing previous tasks separated by date completed
+		- an appbar showing a button for the history display, the current
+		  date and a settings button (left->right)
+		- the body starting with a button to add a new task to a list
+		  extending at the bottom
+	
+	task item:
+		- (left) checkbox to mark task as completed
+		- (right) name and optional description part below it 
+		- optional tags at the bottom (continuous, priority, due at...,ect.)
+		
+	history popup:
+		- list of previously completed tasks in a downwards extending list
+		- items are grouped and sorted by date starting with the most recent
+		  at the top
+		- groups are seperated by a date indicator
+		- items themselves only display name
+	
+	possible settings:
+		- color scheme
+		- left handed mode
+		- remove ads
+		- show completed tasks toggle
